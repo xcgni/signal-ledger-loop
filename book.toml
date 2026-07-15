@@ -1,0 +1,10 @@
+[book]
+title = "Signal, Ledger, Loop"
+description = "How to Measure a Mind Without Lying to It"
+authors = ["Ghost"]
+language = "en"
+src = "src"
+
+[output.html]
+default-theme = "coal"
+preferred-dark-theme = "coal"

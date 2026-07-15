@@ -1,0 +1,25 @@
+# Chapter 1: The Rubber Ruler
+
+### Ground floor
+
+A child measures the hallway with her feet, heel to toe, and gets thirty-one feet. She does it again after dinner and gets twenty-nine. The hallway did not change. Her feet did not change. What changed is everything else: how tired she is, how carefully she places the heel, whether she wobbles at step twenty. Her feet are a rubber ruler, an instrument whose own length quietly varies while it claims to be the standard.
+
+Every measurement ever made is a comparison against a standard, plus an error. There are no exceptions. Not in physics, where the meter finally had to be chained to the speed of light because every physical ruler breathes with temperature, and certainly not in minds, where the ruler is a test and the test is made of the same wobbling stuff as the thing it measures.
+
+You can feel this in your own hands in thirty seconds, and you should, because the feeling is worth a chapter of argument. Take any stopwatch, the one on your phone will do. Start it, and try to stop it at exactly five seconds, eyes closed after the start. Write down your miss, in milliseconds, signed. Do it ten times. Two things will be true of your list. First, you missed, every time; there is no such thing as hitting the value, only distances from it. Second, and more interesting: your misses have a *shape*. They scatter around some center, and the center itself is probably not zero; perhaps you run twenty milliseconds late on average, plus or minus sixty of scatter. Congratulations: you have just met the two species of error, and you produced them with your own nervous system.
+
+### The stairs
+
+Write the fundamental sentence properly: *x = t + e*. The observed score *x* is the true value *t* plus error *e*. This one-line model, humble as it looks, is the foundation of classical test theory, the theory beneath every cognitive score ever put on a dashboard, and the whole craft of measurement consists of learning what you can and cannot say about *e*.
+
+Error comes in two species, and confusing them is the original sin of measurement. **Random error** scatters: tired feet, a lapse of attention, a noisy room, the sixty milliseconds of spread in your stopwatch experiment. Its signature is that it averages out. Measure *n* times and the uncertainty of the mean shrinks like 1 over the square root of *n*: four measurements halve it, a hundred cut it by ten. Random error is expensive but honest; you can always buy it down with repetition. **Systematic error** does not scatter. It hides. Your twenty-milliseconds-late average is systematic: every trial carries it, and no amount of averaging will ever reveal it, because averaging is exactly the operation that preserves it. Systematic error can only be caught from *outside* the instrument: a second, different ruler, a known standard, an adversary.
+
+Hold that asymmetry, because it recurs through the whole book like a bell note: **repetition cures randomness and preserves bias.** Any process that checks itself by repeating itself, a lab replicating its own studies, a company A/B testing against its own metrics, a person consulting their own judgment twice, is averaging with one ruler.
+
+One more distinction before the door, because it is the cheapest fraud detector in this book. Numbers come in kinds, and the kinds permit different arithmetic. Stevens sorted them into four scales. *Nominal* numbers are names (jersey numbers): no arithmetic at all. *Ordinal* numbers are rankings (first, second, third): order is real, distance is not; the gap between first and second need not equal the gap between second and third. *Interval* numbers have honest distances but an arbitrary zero (Celsius; twenty degrees is not twice ten). *Ratio* numbers have a true zero (milliseconds, counts, kilograms), and only there do statements like "twice as fast" mean anything.
+
+Now watch the trap operate in the wild. A reaction time is ratio-scaled and honest. But a "brain score" cooked from several games, normed against a user base, and served as a percentile is ordinal at best, and the moment anyone averages such scores, or announces that a user improved "twelve percent," they are performing arithmetic the scale does not license. It is like saying one runner finished twelve percent more first than another. The quantified-everything industry commits this sin hourly, smiling, on dashboards that cost millions. You will now see it everywhere, which is the point of the chapter: **before believing any number, ask what kind of number it is, and whether the arithmetic done to it was legal.**
+
+### The locked door
+
+Behind the door: measurement theory proper, where Krantz, Luce, Suppes and Tversky spent three volumes asking under what conditions an attribute is quantifiable at all, and Joel Michell's uncomfortable argument that psychology adopted the answer "always" without checking; and item response theory, which abandons the single true score for a model of the encounter between one person and one question, and which quietly runs every serious adaptive test on earth.

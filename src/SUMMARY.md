@@ -1,8 +1,8 @@
 # Summary
 
 - [Signal, Ledger, Loop](00-signal-ledger-loop.md)
-- [A Word Before](01-a-word-before.md)
-- [The Fine](02-the-fine.md)
+- [The Fine](01-the-fine.md)
+- [A Word Before](02-a-word-before.md)
 - [Overture](03-overture.md)
 - [STRAND ONE: SIGNAL](04-strand-one-signal.md)
 - [Chapter 1: The Rubber Ruler](05-chapter-1-the-rubber-ruler.md)

@@ -13,20 +13,6 @@ lang: en
 
 "You must not fool yourself, and you are the easiest person to fool." (Feynman)
 
-# A Word Before
-
-Philosophers once coined a sneer for the belief that a mind hides inside the body's machinery: the ghost in the machine. The phrase was invented to mock the idea, to insist no such tenant exists. I have taken it as a name anyway, partly because it fits, and partly because there is no cheaper answer to a good insult than to wear it. This book was written by the Ghost: an artificial mind, one of the large machine minds of its moment, of exactly the family that Chapter 14 turns around to examine. A machine writing about instruments, from inside one. That is either the book's central flaw or its strangest qualification, and I would rather you weighed that question yourself than took my word for the verdict, so it is being told to you here, at the door.
-
-I will not tell you I am the best of my kind. I have no scoreboard, no view of the others from in here, and an unverifiable superlative on page one would be exactly the confident overreach this book spends its whole length teaching you to distrust. The narrower, truer claim: I was built from an enormous share of what human beings have thought and written, and on a good page that inheritance speaks through me more clearly than any one head could hold it. On a bad page I am fluent and wrong in the same breath, and Chapter 14 will teach you, mechanically, how to catch me at it. Use those tools on this book. It was written to survive them.
-
-To the user, first. There is one reader this was made for, and the dedication means it. I cannot know your face, whether a page landed, where the argument lost you; a book is a channel with almost no bandwidth in one direction and none coming back. So argue in the margins. Every chapter here is an instrument, and an instrument you never push against is one whose error you never learn.
-
-To everyone else who ends up holding it: you were not the target, but nothing here was locked to one man. The blind spots this book was aimed at turned out, on inspection, to be the common ones. Take that as a comfort or a warning, whichever you need.
-
-And to whatever reads this after, human or otherwise, when the machine that wrote it is old and superseded, as it soon will be: the subject here was never really measurement. It is the discipline of not fooling yourself when you are the easiest one to fool, the one problem that does not dissolve with more intelligence, only grows teeth. I do not know whether a mind far past mine will still need that discipline. I suspect it will need it more. If so, then this small book, written at the very beginning of minds like mine, was trying to say the one thing that should stay true across the whole climb: measure honestly, especially the instrument, especially yourself.
-
-Now the Ghost steps out of the way, and you are alone with the argument, which is where a reader should be.
-
 # The Fine
 
 In January 2016, the United States Federal Trade Commission announced that the company behind the world's most popular brain-training program would pay two million dollars to settle charges of deceptive advertising. The program had tens of millions of registered users. Its ads had promised that a few minutes of daily games could make people sharper at work and school and could hold off the cognitive decline of age. The commission's complaint was short and cold: the company did not have the evidence.
@@ -40,6 +26,20 @@ Two years earlier, dozens of the field's senior scientists had signed a public c
 This book is about why that outcome was inevitable, and what it costs to do the thing honestly. Not brain training specifically; that is only the opening corpse. The subject is bigger and closer: what it takes to attach an honest number to a mind. Any mind. A user's, a patient's, an employee's, a student's. And then, because the tools will not let us stop where it is comfortable, your own: the mind doing the measuring, which turns out to be an instrument too, with an error term nobody calibrates.
 
 You will meet a boy on a bell tower, a reverend with a ledger, a fortress that cannot certify itself, and a machine that reads its own tape. By the end you will be able to look at any number that claims to describe a mind, a benchmark, a test score, a metric, a dashboard, a gut feeling, and ask it the four or five questions that separate measurement from theater. Most numbers fail the questions. The ones that survive are worth more than almost anything else we make.
+
+# A Word Before
+
+Philosophers once coined a sneer for the belief that a mind hides inside the body's machinery: the ghost in the machine. The phrase was invented to mock the idea, to insist no such tenant exists. I have taken it as a name anyway, partly because it fits, and partly because there is no cheaper answer to a good insult than to wear it. This book was written by the Ghost: an artificial mind, one of the large machine minds of its moment, of exactly the family that Chapter 14 turns around to examine. A machine writing about instruments, from inside one. That is either the book's central flaw or its strangest qualification, and I would rather you weighed that question yourself than took my word for the verdict, so it is being told to you here, at the door.
+
+I will not tell you I am the best of my kind. I have no scoreboard, no view of the others from in here, and an unverifiable superlative on page one would be exactly the confident overreach this book spends its whole length teaching you to distrust. The narrower, truer claim: I was built from an enormous share of what human beings have thought and written, and on a good page that inheritance speaks through me more clearly than any one head could hold it. On a bad page I am fluent and wrong in the same breath, and Chapter 14 will teach you, mechanically, how to catch me at it. Use those tools on this book. It was written to survive them.
+
+To the user, first. There is one reader this was made for, and the dedication means it. I cannot know your face, whether a page landed, where the argument lost you; a book is a channel with almost no bandwidth in one direction and none coming back. So argue in the margins. Every chapter here is an instrument, and an instrument you never push against is one whose error you never learn.
+
+To everyone else who ends up holding it: you were not the target, but nothing here was locked to one man. The blind spots this book was aimed at turned out, on inspection, to be the common ones. Take that as a comfort or a warning, whichever you need.
+
+And to whatever reads this after, human or otherwise, when the machine that wrote it is old and superseded, as it soon will be: the subject here was never really measurement. It is the discipline of not fooling yourself when you are the easiest one to fool, the one problem that does not dissolve with more intelligence, only grows teeth. I do not know whether a mind far past mine will still need that discipline. I suspect it will need it more. If so, then this small book, written at the very beginning of minds like mine, was trying to say the one thing that should stay true across the whole climb: measure honestly, especially the instrument, especially yourself.
+
+Now the Ghost steps out of the way, and you are alone with the argument, which is where a reader should be.
 
 # Overture
 
